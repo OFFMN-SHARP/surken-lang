@@ -1,0 +1,15 @@
+.auto_createfile=1
+in-file "surken-demo.txt"
+make-var value1
+make-var value2
+clear-value value1
+make-point ptr1,ptr2,ptr3
+move-pointer ptr1 0 0
+do ptr1 write-value "HELLO"
+do ptr1 write-value " "
+do ptr1 write-value "WORLD"
+do ptr1 write-value "!"
+move-pointer ptr2 6 0
+do ptr2 write-value "SURKEN "
+move-pointer ptr3 0 0
+do ptr3 write-value "["
