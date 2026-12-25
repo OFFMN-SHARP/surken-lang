@@ -43,7 +43,7 @@ namespace Surken
                     Description += "    " + _s;
                 ErrorList.Add(new Exception($@"Error [{code}]:
     Position-in:{_pos}
-    Type:Tokenize.{nameof(_type)}
+    Type:Tokenize.{_type.GetType().Name}
     From-description:
 {Description}"));
             }
